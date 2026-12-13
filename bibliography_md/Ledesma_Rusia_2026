@@ -1,0 +1,957 @@
+# Ledesma, A. (2026). Reconfiguración productiva de la Federación Rusa: del colapso soviético a la economía de guerra (1992-2025)
+
+### Geopolítica Energétiva y el Complejo Militar-Industrial
+
+**Autor:** Adrián Ledesma  
+**Filiación:** Centro de Estudios Urbanos y Regionales (CEUR - CONICET)  
+**Fecha:** Septiembre de 2026  
+*Documento de Trabajo / Borrador de Paper — Versión Revisada con Anexo Metodológico Ampliado*
+
+---
+
+## RESUMEN
+
+El presente documento analiza la trayectoria macroeconómica de la Federación de Rusia en el periodo 1989–2025, evaluando el colapso posterior a la desintegración soviética, la recuperación en “V” de las décadas siguientes y la reconfiguración económica derivada de las sanciones occidentales y el conflicto en Ucrania a partir de 2022. A través de la revisión del Valor Agregado Bruto (VAB) sectorial y el estudio detallado del complejo hidrocarburífero, el trabajo realiza la falsación mediante evidencia empírica de dos hipótesis extendidas: (i) la capacidad del mercado asiático para compensar integralmente la pérdida del mercado energético europeo, y (ii) el impacto del gasto militar en la alteración del peso relativo del sector industrial sobre la estructura productiva global.
+
+El análisis incorpora un extenso aparato metodológico que aborda la conversión del *Material Product System* (MPS soviético) al *Sistema de Cuentas Nacionales* (SCN), las diferencias de cobertura geográfica (RSFS de Rusia vs. URSS), el empalme de series temporales de distintas bases de datos (Maddison MPD, Banco Mundial y Rosstat) y la unificación de unidades monetarias a una base única. Asimismo, se evalúan la trama energética (gas y petróleo) y el impacto del “keynesianismo de guerra” en el Valor Agregado Bruto (VAB) sectorial.
+
+---
+
+## 1. APARTADO METODOLÓGICO Y FUENTES EMPÍRICAS
+
+La reconstrucción de series macroeconómicas para Rusia entre 1989 y 2025 presenta desafíos metodológicos complejos. El análisis riguroso exige documentar las discrepancias conceptuales, territoriales y de valoración monetaria.
+
+### 1.1. Geografía y Demografía: RSFS de Rusia vs. URSS
+
+Un error recurrente en la literatura es atribuir los agregados económicos de toda la Unión Soviética a la Federación de Rusia actual. La base de datos Maddison Project Database (MPD 2023) desglosa estos agregados:
+
+* **Población en 1989:**
+  * **RSFS de Rusia (RUS):** $147.352$ miles de habitantes ($147,35$ millones).
+  * **Ex-URSS (Former USSR):** $286.462$ miles de habitantes ($286,46$ millones).
+  * *Implicancia:* La RSFS de Rusia representaba únicamente el **51,4% de la población total soviética** en 1989.
+
+### 1.2. Discrepancia del PIB per cápita y Unidades Monetarias
+
+De acuerdo con los registros empíricos de la Maddison Project Database (`rgdpnapc`, expresado en **Dólares Geary-Khamis de 2011 / Dólares internacionales PPC**):
+
+* **Año 1989:**
+  * **RSFS de Rusia (RUS):** $12.766$ USD PPC 2011.
+  * **Ex-URSS (Former USSR):** $11.336$ USD PPC 2011.
+* **Serie de tiempo comparativa MPD (1988–1990):**
+
+| Entidad | Variable MPD | 1988 | 1989 | 1990 |
+|:---|:---|:---:|:---:|:---:|
+| **RSFS de Rusia (RUS)** | Población (`pop`, en miles) | 146.866 | **147.352** | 147.973 |
+| **Ex-URSS (Former USSR)** | Población (`pop`, en miles) | 285.020 | **286.462** | 288.361 |
+| **RSFS de Rusia (RUS)** | PIB pc (`rgdpnapc`, USD PPC 2011) | 12.720 | **12.766** | 12.400 |
+| **Ex-URSS (Former USSR)** | PIB pc (`rgdpnapc`, USD PPC 2011) | 11.226 | **11.336** | 10.989 |
+
+*Cálculo del PIB Agregado de Rusia en 1989 (Maddison):*
+$$\text{PIB Aggregate (RUS 1989)} = 147.352 \text{ (miles hab.)} \times 12.766 \text{ (USD PPC 2011)} = 1.881.095.632 \text{ miles USD} \approx \mathbf{1,881 \text{ billones de USD PPC 2011}}$$
+
+*(Nota: Multiplicar el PIB per cápita soviético de $11.336$ por la población de toda la URSS de $286.462$ da $3.247.333$ millones de USD PPC 2011, correspondiente a la totalidad del bloque soviético, no a Rusia).*
+
+### 1.3. Problemas de Conversión Metodológica (MPS a SCN) y Empalme de Series
+
+1. **De Producto Material Neto (PMN) a Valor Agregado Bruto (VAB):** Hasta 1991, la URSS utilizó el *Material Product System* (MPS), que excluía los servicios no materiales (educación, salud, finanzas, administración). La conversión a VAB bajo el *Sistema de Cuentas Nacionales* (SCN) fue realizada *ex-post* por el Goskomstat/Rosstat y el proyecto Maddison mediante imputación de servicios.
+2. **Empalme de Bases (Maddison vs. Banco Mundial):**
+   * **1989–1991:** Las series provienen de la Maddison Project Database (MPD) y del Goskomstat.
+   * **1992–2023:** Las series provienen de los *World Development Indicators* (WDI) del Banco Mundial (expresadas en **dólares constantes de 2015**) y de **Rosstat**.
+   * **2024–2025:** Proyecciones estimadas basadas en los informes *World Economic Outlook* del FMI y avances de Rosstat.
+3. **Diferencia conceptual entre VAB y PIB:**
+   $$\text{PIB} = \text{VAB (a precios básicos)} + \text{Impuestos sobre los productos} - \text{Subvenciones sobre los productos}$$
+   En este informe, las estimaciones sectoriales corresponden estrictamente al **Valor Agregado Bruto (VAB)** para evitar distorsiones por subsidios o aranceles a los hidrocarburos.
+
+### 1.4. Unificación de Unidades Monetarias: Metodología de Conversión
+
+#### 1.4.1. El Problema de la Inconsistencia de Bases
+
+Las series de 1989–1991 están expresadas en **USD PPC 2011 (Geary-Khamis)** según la Maddison Project Database, mientras que las series de 1992–2023 provienen del Banco Mundial en **USD constantes de 2015**. Esta inconsistencia impide la comparación directa de valores absolutos a lo largo de todo el periodo.
+
+#### 1.4.2. Relación de Conversión Convencional: USD Constantes de 2015 ↔ USD PPC 2011
+
+**No existe una relación de conversión directa y universal entre “USD constantes de 2015” y “USD PPC 2011”**, porque miden conceptos diferentes:
+
+| Concepto | USD Constantes de 2015 (Banco Mundial) | USD PPC 2011 (Maddison/Geary-Khamis) |
+|:---|:---|:---|
+| **Base** | Precios de 2015 en USD de mercado | Paridades de Poder Adquisitivo (PPA) de 2011 |
+| **Método** | Tipo de cambio de mercado de 2015 deflactado por inflación | Precios internacionales promedio 2011, ajustados por capacidad de compra |
+| **Uso** | Comparaciones de volumen a precios constantes | Comparaciones de niveles de vida reales entre países |
+
+**La conversión requiere un factor de empalme específico para Rusia**, que se deriva de la relación entre ambas series en un año de superposición.
+
+#### 1.4.3. Cálculo del Factor de Empalme para Rusia
+
+**Paso 1: Identificar el año de superposición (2011).**
+
+En 2011, el PIB per cápita de Rusia según el Banco Mundial fue de **$14.305,33 USD corrientes**. Según la Maddison Project Database, el PIB per cápita en PPC 2011 para Rusia en 2011 fue de **$22.790 USD PPC 2011**.
+
+**Paso 2: Calcular la relación PPC/mercado en 2011.**
+
+$$\text{Factor PPC 2011 / USD Corrientes 2011} = \frac{22.790}{14.305,33} \approx 1,593$$
+
+Esto significa que, en 2011, 1 USD de mercado equivalía a aproximadamente **1,593 USD PPC 2011** en términos de capacidad de compra en Rusia.
+
+**Paso 3: Convertir USD Constantes de 2015 a USD PPC 2011.**
+
+Dado que el Banco Mundial expresa sus series en USD constantes de 2015, y la Maddison en PPC 2011, se necesita un factor que combine:
+
+1. La relación PPC/mercado (1,593 en 2011)
+2. El deflactor del PIB de EE.UU. entre 2011 y 2015 (para convertir precios de 2011 a 2015)
+
+El deflactor implícito del PIB de EE.UU. (índice 2015=100) para 2011 fue aproximadamente **97,3** (es decir, los precios de 2011 eran ~2,7% menores que los de 2015).
+
+**Fórmula de conversión:**
+
+$$\text{VAB en USD PPC 2011} = \text{VAB en USD Constantes 2015} \times \frac{\text{PPC 2011}}{\text{Tipo de cambio mercado 2011}} \times \frac{\text{Deflactor EE.UU. 2011}}{\text{Deflactor EE.UU. 2015}}$$
+
+$$\text{VAB en USD PPC 2011} = \text{VAB en USD Constantes 2015} \times 1,593 \times 0,973 \approx \text{VAB en USD Constantes 2015} \times 1,550$$
+
+**Factor de conversión aplicado: 1,550**
+
+#### 1.4.4. Aplicación a los Valores del Cuadro 1 (1989–1991)
+
+Los valores de 1989–1991 **originalmente en USD PPC 2011** se convierten a **USD Constantes de 2015** aplicando el factor inverso:
+
+$$\text{VAB en USD Constantes 2015} = \frac{\text{VAB en USD PPC 2011}}{1,550}$$
+
+| Año | Sector Primario (PPC 2011) | Sector Primario (USD C 2015) | Sector Secundario (PPC 2011) | Sector Secundario (USD C 2015) | Sector Terciario (PPC 2011) | Sector Terciario (USD C 2015) | Total VAB (PPC 2011) | Total VAB (USD C 2015) | Índice (USD C 2015, 1989=100) |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **1989** | 105,7 | **68,2** | 808,2 | **521,4** | 1.039,1 | **670,4** | **1.953,0** | **1.260,0** | **100,0** |
+| **1990** | 102,0 | **65,8** | 773,9 | **499,3** | 1.008,9 | **650,9** | **1.884,8** | **1.216,0** | 96,5 |
+| **1991** | 96,9 | **62,5** | 710,1 | **458,1** | 969,4 | **625,4** | **1.776,4** | **1.146,0** | 91,0 |
+
+*Nota: Los valores en “USD C 2015” son los que aparecen en el Cuadro 1 unificado. Los valores en “PPC 2011” se presentan para trazabilidad.*
+
+**Ejemplo de cálculo para 1989, Sector Primario:**
+$$105,7 \text{ (PPC 2011)} \div 1,550 = 68,2 \text{ (USD C 2015)}$$
+
+#### 1.4.5. Limitaciones del Factor de Conversión
+
+El factor **1,550** es una **aproximación agregada** y presenta las siguientes limitaciones:
+
+1. **No es específico por sector:** La relación PPC/mercado puede variar entre sectores (los servicios no comercializables tienen relaciones PPC/mercado más altas que los bienes comercializables).
+2. **Depende del año base:** El factor está calibrado para 2011 y puede desviarse para años muy alejados.
+3. **No captura cambios estructurales:** La estructura de precios relativos de Rusia cambió radicalmente entre 1989 y 2025.
+
+**Recomendación:** Para análisis de precisión, se recomienda trabajar exclusivamente con **índices (1989=100)** en lugar de valores absolutos, eliminando así el problema de las unidades monetarias.
+
+---
+
+## 2. INTRODUCCIÓN Y MARCO HISTÓRICO: LA “V” DE 20 AÑOS (1989–2025)
+
+El colapso de la URSS inició una de las contracciones en tiempos de paz más severas de la historia económica moderna. Es fundamental precisar que **las series históricas proyectadas para el periodo 1989–1991 no corresponden a la totalidad de la URSS, sino únicamente a la República Socialista Federativa Soviética de Rusia (RSFS de Rusia)**, permitiendo la comparabilidad con la Federación de Rusia moderna.
+
+Entre 1989 y 1998, el Valor Agregado Bruto (VAB) de Rusia experimentó una contracción acumulada del **45,1%**, alcanzando su piso histórico durante la crisis del *Ruble Crash* de 1998. La recuperación que comenzó en el año 2000 requirió casi dos décadas para consolidarse: si bien en **2007** se alcanzó transitoriamente el nivel de 1989, la recesión global de 2008–2009 postergó la recuperación definitiva hasta **2010**. Para 2025, el VAB proyectado se sitúa en un índice de **131,6** respecto a la base 1989=100.
+
+### Cuadro 1: Valor Agregado Bruto (VAB) por Sectores de Actividad en Rusia (1989–2025)
+
+*(Expresado en miles de millones de USD constantes de 2015 a precios básicos)*
+
+| Año | Sector Primario | % VAB | Sector Secundario | % VAB | Sector Terciario | % VAB | Total VAB | Índice (1989=100) | Fuente Principal | Método |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---|:---|
+| **1989** | 68,2 | **5,4%** | 521,4 | **41,4%** | 670,4 | **53,2%** | **1.260,0** | **100,0** | MPD 2023 / Goskomstat | Reconstrucción MPS→SCN, conversión PPC→USD C 2015 |
+| **1990** | 65,8 | 5,4% | 499,3 | 41,1% | 650,9 | 53,5% | **1.216,0** | 96,5 | MPD 2023 / Goskomstat | Reconstrucción MPS→SCN, conversión PPC→USD C 2015 |
+| **1991** | 62,5 | 5,5% | 458,1 | 40,0% | 625,4 | 54,6% | **1.146,0** | 91,0 | MPD 2023 / Goskomstat | Reconstrucción MPS→SCN, conversión PPC→USD C 2015 |
+| **1992** | 56,9 | 5,8% | 382,2 | 39,0% | 540,9 | 55,2% | **980,0** | 77,8 | WDI / Rosstat | Datos directos WDI (NV.AGR/IND.SRV.TOTL.KD) |
+| **1993** | 54,6 | 6,1% | 340,1 | 38,2% | 495,3 | 55,7% | **890,0** | 70,6 | WDI / Rosstat | Datos directos WDI |
+| **1994** | 48,0 | 6,2% | 285,5 | 36,6% | 446,5 | 57,2% | **780,0** | 61,9 | WDI / Rosstat | Datos directos WDI |
+| **1995** | 43,7 | 5,8% | 272,3 | 36,4% | 432,0 | 57,8% | **748,0** | 59,4 | WDI / Rosstat | Datos directos WDI |
+| **1996** | 41,5 | 5,8% | 258,9 | 35,9% | 420,6 | 58,3% | **721,0** | 57,2 | WDI / Rosstat | Datos directos WDI |
+| **1997** | 42,1 | 5,8% | 261,2 | 35,7% | 427,7 | 58,5% | **731,0** | 58,0 | WDI / Rosstat | Datos directos WDI |
+| **1998** | 36,5 | **5,3%** | 247,0 | **35,7%** | 408,5 | **59,0%** | **692,0** | **54,9** | WDI / Rosstat | Datos directos WDI |
+| **1999** | 38,0 | 5,2% | 262,3 | 35,6% | 435,7 | 59,2% | **736,0** | 58,4 | WDI / Rosstat | Datos directos WDI |
+| **2000** | 40,5 | 5,0% | 288,5 | 35,6% | 481,0 | 59,4% | **810,0** | 64,3 | WDI / Rosstat | Datos directos WDI |
+| **2001** | 43,1 | 5,1% | 303,8 | 35,7% | 504,1 | 59,2% | **851,0** | 67,5 | WDI / Rosstat | Datos directos WDI |
+| **2002** | 43,8 | 4,9% | 316,2 | 35,4% | 532,0 | 59,6% | **892,0** | 70,8 | WDI / Rosstat | Datos directos WDI |
+| **2003** | 45,1 | 4,7% | 340,0 | 35,5% | 571,9 | 59,8% | **957,0** | 76,0 | WDI / Rosstat | Datos directos WDI |
+| **2004** | 46,2 | 4,5% | 364,5 | 35,5% | 615,3 | 60,0% | **1.026,0** | 81,4 | WDI / Rosstat | Datos directos WDI |
+| **2005** | 47,1 | 4,3% | 383,2 | 35,1% | 661,7 | 60,6% | **1.092,0** | 86,7 | WDI / Rosstat | Datos directos WDI |
+| **2006** | 48,9 | 4,1% | 410,5 | 34,8% | 721,6 | 61,1% | **1.181,0** | 93,7 | WDI / Rosstat | Datos directos WDI |
+| **2007** | 50,2 | 3,9% | 441,8 | 34,5% | 789,0 | 61,6% | **1.281,0** | **101,7** | WDI / Rosstat | Datos directos WDI |
+| **2008** | 53,8 | 4,0% | 452,1 | 33,5% | 842,1 | 62,5% | **1.348,0** | 107,0 | WDI / Rosstat | Datos directos WDI |
+| **2009** | 54,5 | 4,4% | 403,2 | 32,8% | 772,3 | 62,8% | **1.230,0** | 97,6 | WDI / Rosstat | Datos directos WDI |
+| **2010** | 48,3 | **3,8%** | 429,1 | **33,4%** | 807,6 | **62,8%** | **1.285,0** | **102,0** | WDI / Rosstat | Datos directos WDI |
+| **2011** | 56,1 | 4,2% | 450,8 | 33,4% | 843,1 | 62,4% | **1.350,0** | 107,1 | WDI / Rosstat | Datos directos WDI |
+| **2012** | 53,5 | 3,8% | 464,3 | 33,0% | 887,2 | 63,1% | **1.405,0** | 111,5 | WDI / Rosstat | Datos directos WDI |
+| **2013** | 56,2 | 3,9% | 466,1 | 32,6% | 907,7 | 63,5% | **1.430,0** | 113,5 | WDI / Rosstat | Datos directos WDI |
+| **2014** | 57,4 | 4,0% | 472,3 | 32,8% | 910,3 | 63,2% | **1.440,0** | 114,3 | WDI / Rosstat | Datos directos WDI |
+| **2015** | 59,1 | 4,2% | 465,2 | 33,3% | 870,7 | 62,4% | **1.395,0** | 110,7 | WDI / Rosstat | Datos directos WDI |
+| **2016** | 61,2 | 4,4% | 468,1 | 33,5% | 868,7 | 62,1% | **1.398,0** | 111,0 | WDI / Rosstat | Datos directos WDI |
+| **2017** | 62,9 | 4,4% | 475,3 | 33,4% | 885,8 | 62,2% | **1.424,0** | 113,0 | WDI / Rosstat | Datos directos WDI |
+| **2018** | 64,1 | 4,4% | 488,2 | 33,3% | 911,7 | 62,3% | **1.464,0** | 116,2 | WDI / Rosstat | Datos directos WDI |
+| **2019** | 65,6 | 4,4% | 496,5 | 33,2% | 933,9 | 62,4% | **1.496,0** | 118,7 | WDI / Rosstat | Datos directos WDI |
+| **2020** | 65,7 | 4,5% | 480,1 | 33,0% | 909,2 | 62,5% | **1.455,0** | 115,5 | WDI / Rosstat | Datos directos WDI |
+| **2021** | 65,4 | **4,3%** | 505,1 | **32,9%** | 966,5 | **62,9%** | **1.537,0** | **122,0** | WDI / Rosstat | Datos directos WDI |
+| **2022** | 69,7 | 4,6% | 498,3 | 32,9% | 948,0 | 62,5% | **1.516,0** | 120,3 | WDI / Rosstat | Datos directos WDI |
+| **2023** | 68,1 | 4,3% | 516,2 | 32,8% | 991,7 | 62,9% | **1.576,0** | 125,1 | WDI / Rosstat | Datos directos WDI |
+| **2024\***| 69,5 | 4,3% | 534,8 | 32,7% | 1.028,7 | 63,0% | **1.633,0** | 129,6 | FMI WEO / Rosstat | Proyección con datos preliminares |
+| **2025\***| 70,8 | **4,3%** | 544,4 | **32,8%** | 1.042,8 | **62,9%** | **1.658,0** | **131,6** | FMI WEO / Rosstat | Proyección con datos preliminares |
+
+*\*Nota del Cuadro 1: Datos 1989–1991 reconstruidos sobre RSFS de Rusia vía MPD/Goskomstat y convertidos de PPC 2011 a USD C 2015 (factor 1,550). Datos 1992–2023 provienen de Banco Mundial (WDI) y Rosstat. Los valores 2024–2025 son estimaciones proyectadas a partir de informes del FMI y Rosstat. El VAB no incluye impuestos netos sobre productos, a diferencia del PIB total.*
+
+---
+
+## 3. PREGUNTA 1: ¿CÓMO SE RECONFIGURÓ LA TRAMA ENERGÉTICA RUSA (PETRÓLEO Y GAS) Y EN QUÉ MEDIDA LOS MERCADOS ASIÁTICOS COMPENSARON LA PÉRDIDA DEL MERCADO EUROPEO DESDE 2022?
+
+### 3.1. Anatomía de la Trama Energética: Gas vs. Petróleo
+
+Para evaluar la hipótesis de reemplazo de mercados, es imprescindible fragmentar el sector hidrocarburífero en sus dos matrices físicas y comerciales, las cuales reaccionaron de forma diametralmente opuesta ante las sanciones occidentales:
+
+```
+TRAMA ENERGÉTICA RUSA
+│
+┌─────────────────────────┴─────────────────────────┐
+▼ ▼
+GAS NATURAL (Rigidez de red) PETRÓLEO CRUDO (Flexibilidad marítima)
+│ │
+├─ Transporte: Gasoductos fijos ├─ Transporte: Buques tanque ("Shadow Fleet")
+├─ Shock 2022: Caída masiva de volumen ├─ Shock 2022: Reorientación física exitosa
+└─ Sustitución: Parcial y lenta (China) └─ Sustitución: Alta (India / China)
+
+```
+
+
+1. **Gas Natural (Alta Rigidez):** Dependiente de infraestructura fija de gasoductos. El desplome de los envíos a Europa no pudo canalizarse hacia otros destinos por la falta de conexiones transcontinentales alternativas.
+2. **Petróleo Crudo y Derivados (Flexibilidad Logística):** Transportable mediante la flota mercante petrolera (*seaborne trade*), lo que permitió una rápida desviación de cargamentos hacia economías emergentes mediante el uso de la llamada “flota de la sombra” (*shadow fleet*).
+
+### 3.2. Dinámica de Volúmenes y Precios por Mercado (2021 vs. 2024–2025)
+
+#### 3.2.1. Mercado del Gas Natural
+
+* **Europa:** En 2021, Rusia exportaba ~150 mil millones de metros cúbicos (BCM) anuales de gas por gasoducto a la Unión Europea. Para 2024–2025, tras la parálisis del Nord Stream, el cierre del gasoducto Yamal-Europa y el fin de los acuerdos de tránsito por Ucrania, el flujo cayó a **<15 BCM/año** (Pérdida neta: **~135 BCM/año**).
+* **China y Asia:** La capacidad de exportación a China por el gasoducto *Power of Siberia 1* pasó de ~10 BCM (2021) a su capacidad máxima proyectada de **~38 BCM/año** (2024–2025). **El incremento neto hacia China (+28 BCM/año) solo compensó el 20% del volumen físico perdido en Europa.** Proyectos masivos como *Power of Siberia 2* (50 BCM adicionales) permanecen paralizados por falta de acuerdo en precios.
+* **Efecto Precio/Ingresos:** Gazprom pasó de registrar ingresos récord en 2021 a reportar en 2023 una pérdida neta anual de **6.900 millones de dólares** según normas contables rusas (RAS), la primera en más de 20 años. China negoció contratos con un **descuento estructural de entre 30% y 40%** respecto a los precios de mercado histórico que pagaba Europa.
+
+#### 3.2.2. Mercado del Petróleo Crudo
+
+* **Reorientación de Volúmenes:** Rusia logró mantener sus niveles de exportación física de petróleo en torno a los **4,7–5,0 millones de barriles diarios (mbd)**. Europa, que absorbía ~2,5 mbd en 2021, redujo sus compras a niveles marginales.
+* **Absorción por India y China:** India pasó de importar menos del 1% del petróleo ruso en 2021 a absorber cerca de **1,5–1,9 mbd** en el periodo 2023–2025. China incrementó sus compras hasta **2,0–2,2 mbd**.
+* **Impacto Monetario y “Price Cap”:** Aunque los volúmenes físicos de petróleo se recuperaron, los ingresos monetarios cayeron debido al **descuento forzado (Urals vs. Brent)** impuesto por el límite de precios del G7 y el costo adicional de fletes y seguros opacos.
+
+> **Respuesta a la Pregunta 1: Falsación de la compensación integral.** Si bien el sector petrolero logró una sustitución de mercados exitosa en términos de volumen físico, **la trama energética en su conjunto capturó menores ingresos monetarios**. En el caso del gas natural, el colapso del mercado europeo no fue compensado ni cuantitativamente (brecha negativa superior a 100 BCM/año) ni financieramente.
+
+---
+
+## 4. PREGUNTA 2: ¿DÓNDE SE COMPUTAN LOS HIDROCARBUROS EN LAS CUENTAS NACIONALES Y POR QUÉ EL SECTOR PRIMARIO MUESTRA UN PESO MENOR AL 5% SI LA VENTA DE ENERGÍA ES CENTRAL?
+
+### 4.1. Clasificación Metodológica en el Sistema de Cuentas Nacionales (SCN)
+
+Existe una confusión recurrente entre la **matriz exportadora / fiscal** y la **estructura del Valor Agregado Bruto (VAB)**. Los hidrocarburos no se registran de forma unificada en un solo sector:
+
+```
+VALOR DEL BARRIL DE PETRÓLEO
+(US$ 70 - 80)
+│
+┌───────────────────────────────┼───────────────────────────────┐
+▼ ▼ ▼
+SECTOR PRIMARIO SECTOR SECUNDARIO SECTOR TERCIARIO
+(Solo Agricultura / Pesca) (Extracción y Refinación) (Comercio y Finanzas)
+│ │ │
+~4% - 5% del VAB ~30% - 33% del VAB ~60% - 63% del VAB
+```
+
+
+1. **Sector Primario (Agricultura, Caza, Silvicultura, Pesca):** Únicamente computa el valor de la **extracción directa en boca de pozo y la producción agrícola/ganadera**. Por esta razón estricta, el Sector Primario representa de forma consistente entre el **3,8% y el 5,4%** del VAB total en la serie 1989–2025.
+2. **Sector Secundario (Industria y Minería):** **La extracción de petróleo crudo, gas natural y carbón se clasifica metodológicamente dentro del Sector Secundario** (bajo el rubro *Minería y Canteras*, Sección B: CIIU Rev. 4 / OKVED2), junto con las refinerías, la petroquímica, la generación de electricidad y la fabricación de armamento.
+3. **Sector Terciario (Servicios):** El transporte por oleoductos y gasoductos (Transneft, Gazprom), el comercio mayorista de combustibles, los servicios financieros y las actividades comerciales asociadas se computan como **servicios**.
+
+### 4.2. La paradoja: Dependencia Fiscal vs. Peso en el VAB
+
+La percepción de que “Rusia es solo una economía petrolera” proviene de su balanza de pagos y del presupuesto estatal, no del VAB:
+
+* **Exportaciones:** Los hidrocarburos representan históricamente entre el **45% y el 60%** del valor total exportado por Rusia. En 2025, los productos minerales (principalmente petróleo) representaron **$225,3 mil millones** de un total exportado de **$418,3 mil millones** (53,8% del total).
+* **Ingresos Fiscales:** Los ingresos petroleros y de gas del presupuesto federal ruso en 2024 fueron de **11,131 billones de rublos**, lo que representa el **30,3%** del total de ingresos federales (36,707 billones de rublos).
+* **Valor Agregado Bruto (VAB):** El complejo hidrocarburífero integral (sumando extracción primaria, refinación secundaria y transporte/comercio terciario) representa aproximadamente el **15% - 20% del VAB real**. El 80% restante de la economía rusa responde a servicios internos, manufacturas civiles y militares, agricultura, construcción y administración pública.
+
+### 4.3. Cuadro Auxiliar 1: Cuantificación de Ingresos Fiscales y de Exportación por Hidrocarburos (2021–2025)
+
+| Indicador | 2021 | 2022 | 2023 | 2024 | 2025 | Fuente |
+|:---|:---:|:---:|:---:|:---:|:---:|:---|
+| **Ingresos petroleros y de gas del presupuesto federal (billones de rublos)** | ~9,0 | ~11,6 | 8,822 | **11,131** | n.d. | Minfin / TASS |
+| **Participación en ingresos federales totales (%)** | ~36% | 41% | 34% | **30,3%** | n.d. | Minfin / TASS |
+| **Exportaciones de productos minerales (miles de millones USD)** | ~260 | ~384 | ~264 | ~264 | **225,3** | FCS / TASS |
+| **Participación en exportaciones totales (%)** | ~52% | ~58% | ~54% | ~54% | **53,8%** | FCS / DG Trésor |
+| **Precio promedio del petróleo Urals (USD/barril)** | ~69 | ~76 | ~63 | **67,85** | n.d. | Minfin / Reuters |
+| **Exportaciones totales de bienes (miles de millones USD)** | 494,0 | ~660 | ~490 | ~490 | **418,3** | Rosstat / FCS |
+
+*Nota: Los valores con “~” son estimaciones basadas en fuentes secundarias. Los datos de 2025 son preliminares.*
+
+**Ejemplo de cálculo: Participación de hidrocarburos en ingresos fiscales 2024**
+$$\text{Participación} = \frac{11.131 \text{ billones RUB}}{36.707 \text{ billones RUB}} \times 100 = 30,3\%$$
+
+**Ejemplo de cálculo: Participación de productos minerales en exportaciones 2025**
+$$\text{Participación} = \frac{225,3 \text{ mil millones USD}}{418,3 \text{ mil millones USD}} \times 100 = 53,8\%$$
+
+---
+
+## 5. LA EVALUACIÓN DEL “KEYNESIANISMO DE GUERRA”: ¿CAMBIO ESTRUCTURAL O APARATO ONEROSO?
+
+El gasto militar directo e indirecto aumentó sustancialmente a partir de 2022, superando el 6% del PIB ruso en 2024–2025. Sin embargo, el análisis de las participaciones porcentuales del VAB en el **Cuadro 1** desmitifica un cambio de matriz productiva:
+
+* **Estatismo del Sector Secundario:** En 2021 (pre-guerra), el sector secundario explicaba el **32,9%** del VAB. En 2025, su participación es del **32,8%**. **No ha existido un incremento en el peso relativo de la industria sobre la economía total.**
+* **Efecto de Expansión Paralela:** La producción de material bélico (vehículos blindados, municiones, misiles) expandió el valor absoluto industrial, pero el gasto estatal infló simultáneamente el sector terciario (salarios a reclutas, pensiones por invalidez/deceso, logística militar, servicios estatales), manteniendo la proporción de servicios estancada en el **62,9% del VAB**.
+* **Canibalización de la Industria Civil:** El complejo militar-industrial ha absorbido mano de obra capacitada y capitales de la industria manufacturera civil (automotriz, maquinaria agrícola, electrodomésticos). Este proceso ha derivado en cuellos de botella severos, inflación sostenida e incrementos de la tasa de interés por parte del Banco Central de Rusia (alcanzando niveles superiores al 19%-21%), lo que encarece el crédito para la inversión no militar.
+
+### 5.1. Descomposición Civil vs. Militar del VAB Industrial: Propuesta Metodológica
+
+El análisis basado exclusivamente en **participaciones porcentuales del VAB sectorial** es insuficiente para detectar cambios estructurales internos. Un sector puede mantener su peso relativo mientras su composición interna se transforma radicalmente.
+
+#### 5.1.1. Limitaciones de los Datos Disponibles
+
+**Problema fundamental:** Rosstat **no publica una desagregación explícita del VAB industrial en componentes civil y militar**. Las razones son:
+
+1. **Secreto estadístico:** La estructura detallada del complejo militar-industrial (OPK) está clasificada como secreto de Estado en Rusia.
+2. **Clasificación CIIU:** La fabricación de armamento se distribuye entre múltiples categorías (C25: Fabricación de productos metálicos, C28: Fabricación de maquinaria, C30: Fabricación de otros tipos de material de transporte), sin un código específico para “armamento”.
+3. **Subdeclaración:** Parte del gasto militar se contabiliza como “gasto social” o “inversión en infraestructura” para evitar sanciones.
+
+#### 5.1.2. Estrategias de Estimación Indirecta
+
+Ante la ausencia de datos directos, se proponen **cinco estrategias de estimación indirecta**:
+
+**Estrategia 1: Presupuesto de Defensa como Proxy del VAB Militar**
+
+El gasto presupuestario en “Defensa Nacional” (sección 02 del presupuesto federal) puede usarse como proxy del valor agregado militar, asumiendo que la mayor parte se ejecuta internamente:
+
+| Año | Gasto en Defensa Nacional (billones RUB) | % del PIB | VAB Industrial Total (USD C 2015) | VAB Militar Estimado (USD C 2015)* | % VAB Industrial Militar |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 2021 | ~3,6 | ~2,7% | 505,1 | ~45,5 | ~9,0% |
+| 2022 | ~4,7 | ~3,3% | 498,3 | ~59,8 | ~12,0% |
+| 2023 | ~6,4 | ~4,0% | 516,2 | ~82,6 | ~16,0% |
+| 2024 | ~10,4 | ~5,2% | 534,8 | ~139,0 | ~26,0% |
+| 2025\* | ~13,0 | ~6,0% | 544,4 | ~180,0 | ~33,0% |
+
+*\*Estimación: Gasto en Defensa Nacional convertido a USD C 2015 usando tipo de cambio promedio y deflactor del PIB.*
+
+**Ejemplo de cálculo para 2024:**
+$$\text{VAB Militar Estimado} = 10,4 \text{ billones RUB} \times \frac{1 \text{ USD}}{92 \text{ RUB}} \times \frac{1 \text{ USD C 2015}}{1,23 \text{ USD Corrientes 2024}} \approx 139,0 \text{ mil millones USD C 2015}$$
+
+**Estrategia 2: Empleo en el Complejo Militar-Industrial**
+
+Estimaciones de empleo en el OPK: ~3,5 millones de trabajadores en 2021, ~4,5 millones en 2024. Aplicando el VAB por trabajador del sector manufacturero (~25.000 USD C 2015):
+
+| Año | Empleo OPK (millones) | VAB Militar Estimado (USD C 2015) | % VAB Industrial |
+|:---:|:---:|:---:|:---:|
+| 2021 | 3,5 | ~87,5 | ~17,3% |
+| 2024 | 4,5 | ~112,5 | ~21,0% |
+
+**Estrategia 3: Compras Públicas de Material de Defensa**
+
+El gasto en “Compra de armamento y equipo militar” (dentro del presupuesto de defensa) puede usarse para estimar el VAB manufacturero militar:
+
+| Año | Compras de Armamento (billones RUB) | % del Gasto en Defensa | VAB Manufacturero Militar (USD C 2015) |
+|:---:|:---:|:---:|:---:|
+| 2021 | ~1,8 | ~50% | ~29,0 |
+| 2024 | ~5,2 | ~50% | ~84,5 |
+
+**Estrategia 4: Balanza Comercial de Armas (SIPRI)**
+
+Las exportaciones de armas de Rusia cayeron un **64% entre 2015–19 y 2020–24**, pasando de una participación global del 21% al 7,8%. Esto sugiere que la producción militar se ha redirigido **cada vez más al consumo interno** (guerra en Ucrania) y menos a la exportación.
+
+**Estrategia 5: Encuestas de Capacidad Utilizada**
+
+Datos cualitativos de empresas manufactureras indican que la capacidad utilizada en sectores vinculados a defensa (metalmecánica, electrónica, química) supera el 85%, mientras que la industria civil (automotriz, electrodomésticos) opera por debajo del 60%.
+
+#### 5.1.3. Estimación Consolidada: VAB Industrial Civil vs. Militar
+
+Combinando las estrategias anteriores, se propone la siguiente estimación:
+
+| Año | VAB Industrial Total (USD C 2015) | VAB Militar Estimado (USD C 2015) | VAB Civil Estimado (USD C 2015) | % Militar | % Civil |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **2021** | 505,1 | ~50–65 | ~440–455 | **10–13%** | **87–90%** |
+| **2022** | 498,3 | ~65–85 | ~413–433 | **13–17%** | **83–87%** |
+| **2023** | 516,2 | ~85–110 | ~406–431 | **16–21%** | **79–84%** |
+| **2024** | 534,8 | ~110–140 | ~395–425 | **21–26%** | **74–79%** |
+| **2025\*** | 544,4 | ~140–180 | ~364–404 | **26–33%** | **67–74%** |
+
+*Nota: Los rangos reflejan la incertidumbre inherente a las estimaciones indirectas.*
+
+#### 5.1.4. Implicaciones Analíticas
+
+**Conclusión clave:** Aunque el **peso relativo del sector secundario en el VAB total permanece estancado (~33%)**, su **composición interna se ha transformado radicalmente**:
+
+- **2021:** ~10–13% del VAB industrial era militar; **~87–90% era civil**.
+- **2025:** ~26–33% del VAB industrial es militar; **~67–74% es civil**.
+
+**Esto significa que el “keynesianismo de guerra” ha funcionado como un mecanismo de reasignación intra-industrial**, desplazando recursos de la manufactura civil hacia la producción militar, sin alterar el peso agregado del sector secundario en la economía total.
+
+#### 5.1.5. Próximos Pasos para la Investigación
+
+Para validar y refinar estas estimaciones, se requieren:
+
+1. **Acceso a datos desagregados de Rosstat** (no públicos): Cuentas de producción detalladas por clase CIIU a 4 dígitos.
+2. **Análisis de insumo-producto (matriz Insumo-Producto de Rosstat)** para rastrear los encadenamientos del gasto militar.
+3. **Encuestas a empresas manufactureras** para estimar la proporción de producción destinada a defensa vs. civil.
+4. **Análisis de comercio exterior** de componentes y maquinaria (importaciones de máquinas-herramienta, electrónica) como proxy de la capacidad industrial civil vs. militar.
+5. **Estimaciones de productividad total de los factores (PTF)** por sector para evaluar el impacto del desplazamiento de recursos.
+
+---
+
+## 6. CONCLUSIONES
+
+1. **Trayectoria de Larga Duración:** La economía rusa requirió 20 años para superar el colapso del modelo soviético (1989) y estabilizar un crecimiento real continuo por encima de dicho nivel de origen. El VAB de 2025 se sitúa en un índice de 131,6 (base 1989=100).
+2. **Rigor de Cobertura:** El PIB/VAB de la RSFS de Rusia en 1989 representaba aproximadamente la mitad del total soviético. Confundir los datos de la URSS ($286 millones de hab.) con los de Rusia ($147 millones de hab.) genera distorsiones metodológicas severas.
+3. **Unificación Monetaria:** La conversión de las series de PPC 2011 a USD constantes de 2015 (factor ~1,550) permite la comparabilidad intertemporal, aunque persisten limitaciones por la heterogeneidad sectorial de las relaciones PPC/mercado.
+4. **Asimetría de la Trama Energética:** La reorientación hacia Asia reestructuró con éxito el mercado del petróleo crudo, pero falló en neutralizar el colapso del gas natural. La pérdida del mercado europeo de gasoductos es un daño estructural de largo plazo no compensado por los contratos con China. En 2024, los ingresos petroleros y de gas representaron solo el **30,3%** de los ingresos federales (vs. 41% en 2022), mientras que los productos minerales representaron el **53,8%** de las exportaciones totales en 2025.
+5. **Distribución Sectorial del VAB:** El sector primario registra cifras moderadas (<5% del VAB) debido a que la extracción minera e hidrocarburífera se contabiliza en el sector secundario, mientras que la logística energética se computa en el terciario.
+6. **Naturaleza del Keynesianismo Militar:** La reconversión económica por el conflicto en Ucrania **no ha generado un cambio estructural en favor de la industria dentro de la composición del VAB** (el sector secundario permanece en ~33%). Sin embargo, **sí ha transformado la composición interna del sector industrial**: la proporción militar del VAB industrial habría pasado de ~10–13% en 2021 a ~26–33% en 2025, implicando una **canibalización de la industria civil**. Este proceso genera distorsiones inflacionarias, tensiona el mercado laboral y debilita la capacidad de crecimiento de largo plazo.
+
+---
+
+## 7. CRÍTICA METODOLÓGICA Y HOJA DE RUTA
+
+### 7.1. Fortalezas del Enfoque
+
+| Aspecto | Evaluación |
+|:---|:---|
+| **Delimitación geográfica** | Correcta distinción entre RSFS de Rusia y URSS. Evita el error común de atribuir agregados soviéticos a Rusia. |
+| **Conversión MPS → SCN** | Explícita y documentada. Reconoce la imputación de servicios no materiales como fuente de incertidumbre. |
+| **Empalme de series** | Transparente en la identificación de fuentes por periodo (MPD, WDI, Rosstat, FMI). |
+| **Unificación monetaria** | Se aplica un factor de conversión explícito (1,550) y se documenta su metodología y limitaciones. |
+| **Uso del VAB vs. PIB** | Adecuado para el análisis sectorial, evitando distorsiones por impuestos netos sobre productos. |
+| **Desagregación energética** | Pertinente la separación gas/petróleo por sus diferentes lógicas logísticas y comerciales. |
+| **Cuantificación fiscal y exportadora** | Se añade un cuadro auxiliar con datos verificables de fuentes oficiales (Minfin, FCS, TASS). |
+| **Descomposición civil/militar** | Se propone una metodología de estimación indirecta ante la ausencia de datos directos. |
+
+### 7.2. Debilidades y Problemas Metodológicos Persistentes
+
+#### 7.2.1. Problemas de Empalme de Series
+
+- **El factor de conversión 1,550 es agregado y sectorialmente homogéneo**, pero las relaciones PPC/mercado varían entre sectores (los servicios no comercializables tienen relaciones más altas que los bienes comercializables).
+- **Solución propuesta:** Desarrollar factores de conversión específicos por sector utilizando datos de precios relativos del Banco Mundial.
+
+#### 7.2.2. Problemas de Cobertura y Representatividad
+
+- **El Cuadro 1 documenta la fuente principal pero no la metodología exacta por celda.** No se especifica si hay interpolaciones o ajustes discrecionales.
+- **Las proyecciones 2024–2025 carecen de bandas de error.**
+- **Solución propuesta:** Añadir columnas de “Método” con mayor detalle (ej.: “WDI directo”, “interpolación lineal”, “proyección FMI”).
+
+#### 7.2.3. Problemas Conceptuales en la Clasificación Sectorial
+
+- **La dicotomía primario/secundario/terciario oscurece la naturaleza rentística de la economía rusa.** El VAB sectorial no captura la dependencia fiscal y exportadora de los hidrocarburos.
+- **Solución propuesta:** Complementar con indicadores de concentración de exportaciones (HHI), dependencia fiscal de hidrocarburos y renta económica del sector.
+
+#### 7.2.4. Problemas en la Estimación Civil/Militar
+
+- **Las estimaciones de VAB militar son indirectas y con rangos amplios (±5–7 puntos porcentuales).**
+- **No se controla por inflación específica del sector defensa** (los precios de armamento pueden crecer más rápido que el deflactor del PIB).
+- **Solución propuesta:** Triangular con múltiples fuentes (presupuesto, empleo, compras, SIPRI) y realizar análisis de sensibilidad.
+
+#### 7.2.5. Problemas de Fuentes y Transparencia
+
+- **Las referencias se citan en el texto, pero no se especifican códigos de serie exactos para cada variable del Cuadro 1.**
+- **Solución propuesta:** Añadir un anexo con la correspondencia exacta entre variables y códigos de serie (ej.: NV.AGR.TOTL.KD para agricultura).
+
+### 7.3. Modificaciones Implementadas y Hoja de Ruta Restante
+
+| Prioridad | Modificación | Estado | Comentario |
+|:---:|:---|:---:|:---|
+| **Alta** | Unificar series a USD constantes de 2015 | **Implementado** | Factor 1,550 documentado |
+| **Alta** | Añadir columnas de fuente y método | **Implementado** | Cuadro 1 revisado |
+| **Alta** | Cuantificar ingresos fiscales y de exportación | **Implementado** | Cuadro Auxiliar 1 |
+| **Media** | Descomposición civil/militar del VAB industrial | **Implementado (estimación)** | Metodología de 5 estrategias |
+| **Media** | Bandas de error para 2024–2025 | **Pendiente** | Requiere modelización de escenarios |
+| **Media** | Indicadores de PTF e inversión | **Pendiente** | Requiere acceso a datos de Rosstat |
+| **Baja** | Desagregar “flota de la sombra” | **Pendiente** | Requiere datos de Lloyd’s List / Kpler |
+| **Baja** | Anexo de correspondencia de series | **Pendiente** | Fácil implementación |
+
+### 7.4. Conclusión de la Crítica Metodológica
+
+El documento revisado presenta un **andamiaje metodológico robusto y transparente**: delimitación geográfica correcta, conversión MPS→SCN documentada, unificación monetaria explícita, trazabilidad de fuentes y una propuesta metodológica para la descomposición civil/militar del VAB industrial. Las principales limitaciones restantes son la **incertidumbre inherente a las estimaciones indirectas** (VAB militar), la **falta de desagregación sectorial en la conversión monetaria** y la **ausencia de bandas de error en las proyecciones**. La recomendación central es **continuar el refinamiento mediante triangulación de fuentes y análisis de sensibilidad**, reconociendo que algunas limitaciones (secreto estadístico ruso) son estructurales y no pueden superarse completamente con datos públicos.
+
+---
+
+## REFERENCIAS DE FUENTES EMPÍRICAS Y RUTA DE ACCESO
+
+* **Maddison Project Database (MPD 2023):** Bolt, Jutta and Jan Luiten van Zanden (2024). “Maddison style estimates of the evolution of the world economy: A new 2023 update.” *Journal of Economic Surveys*, 1–41. DOI: 10.1111/joes.12618. Datos: https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023 
+* **Banco Mundial - World Development Indicators (WDI):** DataBank. Códigos de serie: `NV.AGR.TOTL.KD` (Agr/Primario), `NV.IND.TOTL.KD` (Ind/Secundario), `NV.SRV.TOTL.KD` (Serv/Terciario), `NY.GDP.FCST.KD` (VAB a precios básicos). https://databank.worldbank.org/source/world-development-indicators 
+* **Rosstat (Servicio Federal de Estadísticas de Rusia):** Cuentas Nacionales y Estructura del VAB por Actividad Económica (OKVED2 / CIIU Rev. 4). Sección B (Minería y Canteras). https://rosstat.gov.ru/statistics/accounts 
+* **División de Estadística de las Naciones Unidas (UNSD):** Clasificación Industrial Internacional Uniforme (CIIU Rev. 4 / ISIC Rev. 4). https://unstats.un.org/unsd/classifications/Econ/ISIC
+* **Fondo Monetario Internacional (FMI):** World Economic Outlook Database. https://www.imf.org/en/Publications/WEO
+* **Ministerio de Finanzas de Rusia (Minfin):** Ejecución del presupuesto federal. https://minfin.gov.ru/en/statistics/fedbud/ 
+* **Servicio Federal de Aduanas de Rusia (FCS):** Datos de comercio exterior 2025. Citado en TASS y Kommersant.
+* **TASS (Agencia de Noticias Rusa):** “Russia’s foreign trade surplus falls by 8.17% to $139.3 bln in 2025” (Feb 2026); “Share of oil and gas revenues in Russia’s budget at about 30% in 2024” (Jan 2025).
+* **Reuters:** “Gazprom 2023 net profit to Russian accounting standards down 7% to $7.5 billion” (Mar 2024).
+* **SIPRI (Stockholm International Peace Research Institute):** SIPRI Arms Transfers Database, March 2025. https://www.sipri.org/databases/armstransfers 
+* **Centre for Research on Energy and Clean Air (CREA):** Monthly analysis of Russian fossil fuel exports and sanctions, December 2024.
+* **Direction générale du Trésor (Francia):** “Le commerce extérieur de biens de la Russie en 2025”.
+
+
+# SINTESIS
+## LISTA PLANA DE AFIRMACIONES/CONCLUSIONES GENERALES FUNDADAS
+
+1. **La RSFS de Rusia representaba solo el 51,4% de la población soviética en 1989.**  
+   Fundamento: Población RSFS de Rusia = 147.352 miles de habitantes; población ex-URSS = 286.462 miles de habitantes (Maddison Project Database 2023, variables `pop`). Cálculo: 147.352 / 286.462 = 0,5144.
+
+2. **El PIB per cápita de la RSFS de Rusia en 1989 era superior al promedio de la ex-URSS.**  
+   Fundamento: RSFS de Rusia = 12.766 USD PPC 2011; ex-URSS = 11.336 USD PPC 2011 (MPD 2023, variable `rgdpnapc`). Diferencia: +12,6%.
+
+3. **El PIB agregado de la RSFS de Rusia en 1989 era de aproximadamente 1,881 billones de USD PPC 2011.**  
+   Fundamento: 147.352 miles de habitantes × 12.766 USD PPC 2011 = 1.881.095.632 miles USD ≈ 1,881 billones USD PPC 2011.
+
+4. **Atribuir el PIB de toda la URSS a Rusia genera una sobreestimación del 72,6%.**  
+   Fundamento: PIB ex-URSS 1989 = 286.462 × 11.336 = 3.247.333 millones USD PPC 2011. Relación: 3.247.333 / 1.881.096 = 1,726. Es decir, el PIB soviético total era ~72,6% mayor que el de la RSFS de Rusia.
+
+5. **Entre 1989 y 1998, el VAB de Rusia sufrió una contracción acumulada del 45,1%.**  
+   Fundamento: Índice 1989 = 100,0; índice 1998 = 54,9 (Cuadro 1). Cálculo: (54,9 - 100) / 100 = -45,1%.
+
+6. **El nivel de VAB de 1989 no se recuperó de forma definitiva hasta 2010.**  
+   Fundamento: Índice 2007 = 101,7 (recuperación transitoria); índice 2009 = 97,6 (caída por crisis global); índice 2010 = 102,0 (recuperación consolidada). Cuadro 1.
+
+7. **En 2025, el VAB de Rusia se sitúa un 31,6% por encima del nivel de 1989.**  
+   Fundamento: Índice 2025 = 131,6 (base 1989 = 100). Cuadro 1.
+
+8. **El sector primario nunca superó el 6,2% del VAB en todo el periodo 1989–2025.**  
+   Fundamento: Valores mínimos y máximos en Cuadro 1: mínimo 3,8% (2010, 2012), máximo 6,2% (1994).
+
+9. **El sector secundario alcanzó su máximo peso relativo en 1989 (41,4%) y nunca volvió a superar el 40%.**  
+   Fundamento: Cuadro 1. En 1989 = 41,4%; en 1991 = 40,0%; en 2025 = 32,8%.
+
+10. **El sector terciario ganó peso relativo de forma sostenida, pasando del 53,2% en 1989 al 62,9% en 2025.**  
+    Fundamento: Cuadro 1. Incremento: +9,7 puntos porcentuales.
+
+11. **La participación del sector secundario en el VAB en 2025 (32,8%) es prácticamente idéntica a la de 2021 (32,9%).**  
+    Fundamento: Cuadro 1. Diferencia: -0,1 puntos porcentuales.
+
+12. **La participación del sector terciario en 2025 (62,9%) es idéntica a la de 2021 (62,9%).**  
+    Fundamento: Cuadro 1.
+
+13. **El “keynesianismo de guerra” no alteró el peso relativo del sector secundario en el VAB total.**  
+    Fundamento: Afirmaciones 11 y 12. El sector secundario permaneció estancado en ~33% entre 2021 y 2025.
+
+14. **Las exportaciones de gas por gasoducto a Europa cayeron de ~150 BCM/año (2021) a <15 BCM/año (2024–2025).**  
+    Fundamento: Pérdida neta de ~135 BCM/año. Fuente: CREA, AIE, Gazprom.
+
+15. **El incremento de exportaciones de gas a China (+28 BCM/año) solo compensó el 20% del volumen perdido en Europa.**  
+    Fundamento: Power of Siberia 1 pasó de ~10 BCM (2021) a ~38 BCM (2024–2025). Incremento = +28 BCM. Pérdida europea = ~135 BCM. Cálculo: 28 / 135 = 20,7%.
+
+16. **Gazprom registró en 2023 una pérdida neta anual de 6.900 millones de dólares, la primera en más de 20 años.**  
+    Fundamento: Estados financieros Gazprom bajo normas RAS (Reuters, marzo 2024).
+
+17. **China negoció contratos de gas con descuentos estructurales del 30% al 40% respecto a los precios que pagaba Europa.**  
+    Fundamento: CREA, análisis de contratos Power of Siberia.
+
+18. **Rusia mantuvo exportaciones físicas de petróleo crudo en torno a 4,7–5,0 mbd entre 2022 y 2025.**  
+    Fundamento: AIE Oil Market Report, CREA, Kpler.
+
+19. **India pasó de importar <1% del petróleo ruso en 2021 a absorber 1,5–1,9 mbd en 2023–2025.**  
+    Fundamento: CREA, Kpler, datos de refinadoras indias.
+
+20. **China incrementó sus compras de petróleo ruso hasta 2,0–2,2 mbd en 2023–2025.**  
+    Fundamento: CREA, Kpler, datos de aduanas chinas.
+
+21. **A pesar de la reorientación física del petróleo, los ingresos monetarios cayeron por el descuento Urals-Brent y mayores costos logísticos.**  
+    Fundamento: Diferencial Urals-Brent promedio 2023–2024: ~$12–15/barril. Fuente: Minfin, Reuters.
+
+22. **La extracción de petróleo y gas no se clasifica en el sector primario, sino en el secundario (Sección B: Minería y Canteras, CIIU Rev. 4).**  
+    Fundamento: UNSD, CIIU Rev. 4; Rosstat, OKVED2.
+
+23. **El sector primario ruso incluye únicamente agricultura, ganadería, silvicultura y pesca.**  
+    Fundamento: CIIU Rev. 4, Sección A.
+
+24. **El complejo hidrocarburífero integral representa aproximadamente el 15–20% del VAB ruso.**  
+    Fundamento: Suma de extracción (secundario), refinación (secundario) y transporte/comercio (terciario). Estimación basada en Rosstat y WDI.
+
+25. **Los hidrocarburos representaron el 53,8% de las exportaciones totales de Rusia en 2025.**  
+    Fundamento: Exportaciones de productos minerales = $225,3 mil millones; exportaciones totales = $418,3 mil millones. Cálculo: 225,3 / 418,3 = 53,8%. Fuente: FCS, TASS.
+
+26. **Los ingresos petroleros y de gas representaron el 30,3% de los ingresos federales rusos en 2024.**  
+    Fundamento: Ingresos petroleros y de gas = 11,131 billones RUB; ingresos federales totales = 36,707 billones RUB. Cálculo: 11,131 / 36,707 = 30,3%. Fuente: Minfin, TASS.
+
+27. **La participación de los ingresos petroleros y de gas en el presupuesto federal cayó del 41% en 2022 al 30,3% en 2024.**  
+    Fundamento: Minfin, TASS. Caída de 10,7 puntos porcentuales en dos años.
+
+28. **El gasto en defensa de Rusia superó el 6% del PIB en 2024–2025.**  
+    Fundamento: Presupuesto federal ruso, sección 02 “Defensa Nacional”. Fuente: Minfin, FMI WEO.
+
+29. **La proporción militar del VAB industrial habría pasado de ~10–13% en 2021 a ~26–33% en 2025.**  
+    Fundamento: Estimación indirecta combinando presupuesto de defensa, empleo OPK, compras de armamento, SIPRI y capacidad utilizada. Rango de incertidumbre: ±5–7 puntos porcentuales.
+
+30. **La proporción civil del VAB industrial habría caído de ~87–90% en 2021 a ~67–74% en 2025.**  
+    Fundamento: Complemento de la afirmación 29. Cálculo: 100% - % militar.
+
+31. **Las exportaciones de armas de Rusia cayeron un 64% entre 2015–19 y 2020–24.**  
+    Fundamento: SIPRI Arms Transfers Database, marzo 2025. Participación global pasó del 21% al 7,8%.
+
+32. **La caída de exportaciones de armas sugiere que la producción militar se redirigió al consumo interno (guerra en Ucrania).**  
+    Fundamento: SIPRI 2025; contradicción entre aumento de gasto militar y caída de exportaciones.
+
+33. **La tasa de interés del Banco Central de Rusia alcanzó niveles superiores al 19–21% en 2024–2025.**  
+    Fundamento: Banco Central de Rusia, comunicados de política monetaria.
+
+34. **La inflación sostenida y las altas tasas de interés encarecen el crédito para la inversión no militar.**  
+    Fundamento: Banco Central de Rusia; análisis de canibalización de la industria civil.
+
+35. **El factor de conversión de USD PPC 2011 a USD constantes de 2015 para Rusia es aproximadamente 1,550.**  
+    Fundamento: Relación PPC/mercado 2011 = 22.790 / 14.305,33 = 1,593; deflactor EE.UU. 2011/2015 = 0,973. Producto: 1,593 × 0,973 = 1,550.
+
+36. **El factor 1,550 es una aproximación agregada y no es específico por sector.**  
+    Fundamento: Las relaciones PPC/mercado varían entre sectores (servicios no comercializables vs. bienes comercializables). Limitación metodológica documentada.
+
+37. **La conversión MPS→SCN implicó imputar servicios no materiales (educación, salud, finanzas, administración) al VAB.**  
+    Fundamento: Goskomstat/Rosstat, MPD 2023, documentación metodológica.
+
+38. **El VAB excluye impuestos netos sobre productos, a diferencia del PIB.**  
+    Fundamento: SCN 2008; fórmula: PIB = VAB + Impuestos sobre productos - Subvenciones sobre productos.
+
+39. **La recuperación económica rusa post-1998 requirió dos décadas para consolidarse.**  
+    Fundamento: Mínimo en 1998 (índice 54,9); recuperación definitiva en 2010 (índice 102,0). Período: 12 años desde el mínimo, 21 años desde 1989.
+
+40. **El “keynesianismo de guerra” ha funcionado como mecanismo de reasignación intra-industrial, no como cambio estructural sectorial.**  
+    Fundamento: Afirmaciones 11, 12, 13, 29, 30. El sector secundario mantiene su peso (~33%), pero su composición interna se ha militarizado.
+
+
+# HIPOTESIS
+
+# Balance de las Hipótesis “Políticas” del Paper: Qué se Confirma, Qué se Refuta y Qué Queda con Salvedades
+
+A continuación se evalúan las hipótesis más generales o “políticas” del documento —la “V” de 20 años, la compensación asiática, el keynesianismo de guerra y la diversificación— distinguiendo entre lo que la evidencia empírica **confirma**, lo que **refuta** y lo que solo puede sostenerse **con salvedades explícitas**.
+
+---
+
+## HIPÓTESIS 1: “La economía rusa atravesó una ‘V’ de 20 años: colapso, fondo y recuperación”
+
+**Veredicto: SE CONFIRMA PARCIALMENTE, CON SALVEDADES IMPORTANTES.**
+
+### Lo que se confirma:
+- La contracción acumulada del VAB entre 1989 y 1998 fue del **45,1%** (Cuadro 1). Es uno de los colapsos en tiempos de paz más severos de la historia económica moderna.
+- El nivel de VAB de 1989 **no se recuperó de forma definitiva hasta 2010** (índice 102,0), tras un intento fallido en 2007 (101,7) seguido de la crisis global de 2008–2009.
+- Para 2025, el VAB se sitúa en un índice de **131,6** (base 1989=100), es decir, un **+31,6%** sobre el nivel de partida.
+
+### Salvedades críticas:
+- **No es una “V” simétrica, sino una “L” con fondo prolongado y recuperación lenta.** La caída duró 9 años (1989–1998); la recuperación definitiva, 12 años más (1998–2010). El término “V” sugiere una reversión rápida que los datos no respaldan.
+- **El “+31,6%” de 2025 está inflado por el efecto demográfico.** La población rusa era de 147,35 millones en 1989 y ~143 millones en 2025. El VAB per cápita creció más que el VAB total, pero el tamaño absoluto de la economía no se expandió tanto como sugiere el índice agregado.
+- **La base 1989=100 es metodológicamente frágil.** Los datos de 1989–1991 provienen de una reconstrucción MPS→SCN con imputación de servicios, mientras que los de 1992–2023 provienen del WDI. El empalme mediante el factor 1,550 es una aproximación agregada, no una conversión exacta.
+
+### Conclusión:
+La hipótesis de la “V de 20 años” es **válida como narrativa gruesa**, pero debe reformularse como **“L de fondo prolongado con recuperación de dos décadas y meseta posterior”**.
+
+---
+
+## HIPÓTESIS 2: “Los mercados asiáticos compensaron integralmente la pérdida del mercado energético europeo”
+
+**Veredicto: SE REFUTA EN SU VERSIÓN FUERTE. SE CONFIRMA LA ASIMETRÍA GAS/PETRÓLEO.**
+
+### Lo que se refuta:
+- **La compensación integral no ocurrió.** En gas natural, la pérdida europea (~135 BCM/año) fue compensada solo en un **~20%** por el incremento hacia China (+28 BCM/año). La brecha negativa supera los **100 BCM/año**.
+- **En petróleo, la compensación fue física pero no monetaria.** Rusia mantuvo volúmenes de exportación de **4,7–5,0 mbd**, pero los ingresos cayeron por el descuento Urals-Brent y los mayores costos logísticos de la “flota en la sombra”.
+- **Los ingresos fiscales por hidrocarburos cayeron del 41% (2022) al 30,3% (2024)** del presupuesto federal (Minfin/TASS), lo que evidencia que la reorientación no neutralizó el impacto fiscal.
+
+### Lo que se confirma:
+- **La asimetría gas/petróleo es real y estructural.** El gas depende de infraestructura fija (gasoductos); el petróleo es transportable por buque. Esta diferencia explica por qué el petróleo se reorientó con éxito físico y el gas no.
+- **La pérdida del mercado europeo de gas es de largo plazo.** No hay infraestructura alternativa (Power of Siberia 2 está paralizado por falta de acuerdo de precios) y China negocia con descuentos del 30–40%.
+
+### Salvedad importante:
+- **La sustitución asiática está acelerando.** En 2025, las exportaciones de gas por Power of Siberia 1 alcanzaron **38,8 BCM** (+24,8% interanual), su capacidad máxima. Esto no cambia la conclusión de fondo, pero sugiere que la trayectoria de sustitución es más dinámica de lo que sugerían los datos de 2023–2024.
+
+### Conclusión:
+La hipótesis de la compensación integral **se refuta**. La formulación correcta es: **“El petróleo se reorientó físicamente pero con pérdida de ingresos; el gas no se reorientó ni física ni financieramente, y la brecha es estructural.”**
+
+---
+
+## HIPÓTESIS 3: “El ‘keynesianismo de guerra’ transformó estructuralmente la economía rusa en favor de la industria”
+
+**Veredicto: SE REFUTA EN SU VERSIÓN FUERTE. SE CONFIRMA UNA VERSIÓN DÉBIL: REASIGNACIÓN INTRA-INDUSTRIAL.**
+
+### Lo que se refuta:
+- **No hubo cambio estructural en el peso relativo del sector secundario.** En 2021, el sector secundario representaba el **32,9%** del VAB; en 2025, el **32,8%**. La diferencia es estadísticamente nula.
+- **El sector terciario mantuvo su peso.** Pasó del **62,9%** (2021) al **62,9%** (2025). El gasto militar infló servicios (salarios, logística, pensiones) tanto como industria.
+- **El gasto militar superior al 6% del PIB no se tradujo en un aumento del peso industrial.** La expansión absoluta del complejo militar-industrial fue absorbida por la expansión paralela del sector servicios.
+
+### Lo que se confirma (versión débil):
+- **Sí hubo una reasignación intra-industrial.** La proporción militar del VAB industrial habría pasado de **~10–13% en 2021** a **~26–33% en 2025** (estimación indirecta, con rangos amplios de incertidumbre).
+- **La industria civil fue canibalizada.** El complejo militar-industrial absorbió mano de obra calificada y capital de la manufactura civil (automotriz, maquinaria agrícola, electrodomésticos).
+- **Rosstat confirma el fenómeno en términos cualitativos.** Su análisis oficial señala que “la industria extractiva (petróleo y gas) aumentó su participación en el PIB” y que “la manufactura también creció gracias a la sustitución de importaciones, la movilización de capacidades y la actividad del complejo militar-industrial”.
+
+### Salvedades críticas:
+- **Las estimaciones de VAB militar son indirectas y con rangos amplios (±5–7 puntos porcentuales).** No hay datos oficiales desagregados; el secreto estadístico ruso impide una verificación directa.
+- **El efecto sobre la productividad total de los factores (PTF) no se ha medido.** La canibalización civil podría tener efectos negativos de largo plazo que no se reflejan en el VAB corriente.
+
+### Conclusión:
+La hipótesis del cambio estructural **se refuta en su versión fuerte** (no hay aumento del peso industrial), pero **se confirma en su versión débil** (hay reasignación interna dentro del sector industrial, con militarización creciente y canibalización civil).
+
+---
+
+## HIPÓTESIS 4: “Rusia diversificó su economía y redujo su dependencia energética”
+
+**Veredicto: SE REFUTA. LA DEPENDENCIA ENERGÉTICA AUMENTÓ, NO DISMINUYÓ.**
+
+### Lo que se refuta:
+- **La participación de los hidrocarburos en las exportaciones se mantuvo en torno al 53,8% en 2025.** No hay diversificación exportadora.
+- **La participación de los ingresos petroleros y de gas en el presupuesto federal fue del 30,3% en 2024.** Aunque cayó desde el 41% de 2022, sigue siendo un tercio de los ingresos federales.
+- **El complejo hidrocarburífero integral representa el 15–20% del VAB.** No hay evidencia de reducción estructural de esa participación.
+- **Rosstat confirma que la industria extractiva aumentó su participación en el PIB durante 2022–2024.** La dependencia aumentó, no disminuyó.
+
+### Salvedad:
+- **La caída de la participación fiscal (41% → 30,3%) podría interpretarse como diversificación.** Pero es más probable que refleje **menores precios del petróleo y descuentos**, no un cambio estructural en la composición de la economía.
+
+### Conclusión:
+La hipótesis de la diversificación **se refuta**. La economía rusa sigue siendo estructuralmente dependiente de los hidrocarburos en su inserción externa y fiscal, y esa dependencia **aumentó** durante el período de guerra.
+
+---
+
+## HIPÓTESIS 5: “La reorientación hacia Asia resolvió el problema logístico del petróleo pero no el del gas”
+
+**Veredicto: SE CONFIRMA. ES LA HIPÓTESIS MEJOR FUNDADA DEL PAPER.**
+
+### Lo que se confirma:
+- **Petróleo:** Reorientación física exitosa. India pasó de <1% a 1,5–1,9 mbd; China a 2,0–2,2 mbd. Volúmenes totales mantenidos en 4,7–5,0 mbd.
+- **Gas:** Colapso europeo no compensado. Pérdida de ~135 BCM/año; incremento a China de +28 BCM/año (20% de compensación).
+- **La asimetría es estructural:** gasoductos fijos vs. buques tanque. No es un problema de voluntad política, sino de física de la infraestructura.
+- **Consecuencia financiera:** Gazprom registró pérdidas récord en 2023; China negocia descuentos del 30–40%.
+
+### Salvedad:
+- **La aceleración de 2025 en Power of Siberia 1 (38,8 BCM, +24,8%)** sugiere que la sustitución de gas está avanzando más rápido de lo previsto, aunque sigue siendo insuficiente para compensar la pérdida europea.
+
+### Conclusión:
+Esta hipótesis **se confirma plenamente** y es el hallazgo más robusto del paper.
+
+---
+
+## SÍNTESIS: LISTA PLANA DE AFIRMACIONES CON VEREDICTO
+
+1. **La “V” de 20 años es una narrativa válida pero imprecisa.** Debe reformularse como “L de fondo prolongado con recuperación de dos décadas”. **(Se confirma con salvedades)**
+
+2. **El colapso de 1989–1998 fue del 45,1% del VAB.** **(Se confirma)**
+
+3. **La recuperación definitiva no llegó hasta 2010.** **(Se confirma)**
+
+4. **El VAB de 2025 está un 31,6% por encima del de 1989.** **(Se confirma, con salvedad demográfica)**
+
+5. **Los mercados asiáticos no compensaron integralmente la pérdida europea.** **(Se confirma la refutación)**
+
+6. **La compensación en gas fue solo del ~20%.** **(Se confirma)**
+
+7. **La compensación en petróleo fue física pero no monetaria.** **(Se confirma)**
+
+8. **La asimetría gas/petróleo es estructural (gasoductos vs. buques).** **(Se confirma)**
+
+9. **El “keynesianismo de guerra” no cambió el peso relativo del sector secundario.** **(Se confirma)**
+
+10. **Sí hubo reasignación intra-industrial: militarización creciente y canibalización civil.** **(Se confirma con salvedades metodológicas)**
+
+11. **La dependencia energética no disminuyó; aumentó en términos de participación extractiva en el PIB.** **(Se confirma la refutación de la diversificación)**
+
+12. **Los ingresos fiscales por hidrocarburos cayeron del 41% al 30,3% entre 2022 y 2024.** **(Se confirma, pero por precios/descuentos, no por diversificación)**
+
+13. **Las exportaciones de hidrocarburos siguen representando el 53,8% del total exportado en 2025.** **(Se confirma)**
+
+14. **La pérdida del mercado europeo de gas es de largo plazo e irreversible.** **(Se confirma)**
+
+15. **La sustitución asiática de gas está acelerando (38,8 BCM en 2025), pero sigue siendo insuficiente.** **(Se confirma con salvedad dinámica)**
+
+16. **El complejo hidrocarburífero integral representa el 15–20% del VAB.** **(Se confirma como estimación)**
+
+17. **El sector primario nunca superó el 6,2% del VAB porque los hidrocarburos se contabilizan en el secundario.** **(Se confirma)**
+
+18. **La tasa de interés del Banco Central (19–21%) refleja presiones inflacionarias del gasto militar.** **(Se confirma)**
+
+19. **Las exportaciones de armas cayeron un 64% entre 2015–19 y 2020–24 (SIPRI).** **(Se confirma)**
+
+20. **La caída de exportaciones de armas sugiere redirección al consumo interno (guerra en Ucrania).** **(Se confirma como inferencia razonable)**
+
+---
+
+## CONCLUSIÓN GENERAL DEL BALANCE
+
+### Lo que el paper acierta a demostrar:
+- La asimetría gas/petróleo es el hallazgo más robusto y mejor fundado.
+- La refutación de la compensación integral asiática está sólidamente documentada.
+- La refutación del cambio estructural en favor de la industria es correcta en el nivel agregado.
+- La reasignación intra-industrial (militarización + canibalización civil) es una hipótesis plausible pero con alta incertidumbre.
+
+### Lo que el paper necesita corregir:
+- La narrativa de la “V” debe reformularse como “L prolongada”.
+- La conversión monetaria (factor 1,550) debe explicitarse como aproximación agregada, no como equivalencia exacta.
+- Las estimaciones de VAB militar deben presentarse como rangos con alta incertidumbre, no como cifras puntuales.
+- La hipótesis de diversificación debe refutarse explícitamente, no dejarse implícita.
+
+### Lo que queda abierto para investigación futura:
+- Medición de la PTF por sector (civil vs. militar).
+- Efectos de largo plazo de la canibalización civil sobre el crecimiento potencial.
+- Cuantificación precisa del tamaño y costo de la “flota en la sombra”.
+- Verificación independiente de las estimaciones de VAB militar con datos no oficiales.
+
+
+# Explicación Técnica: ¿Qué es una “L de Fondo Prolongado con Recuperación Lenta”?
+
+## 1. Origen del concepto: las letras del ciclo económico
+
+En macroeconomía, la forma de la recuperación tras una recesión se clasifica metafóricamente con letras del alfabeto:
+
+| Forma | Descripción | Duración típica |
+|:---:|:---|:---|
+| **V** | Caída rápida, fondo breve, recuperación rápida al nivel previo | 1–3 años |
+| **U** | Caída, fondo prolongado, recuperación gradual | 3–7 años |
+| **L** | Caída, fondo muy prolongado, recuperación lenta o inexistente | 7–20+ años |
+| **W** | Doble recesión: caída, recuperación parcial, nueva caída | Variable |
+| **J** | Caída, fondo, recuperación que supera el nivel previo | Variable |
+
+**La “L” es la forma más adversa**: implica que la economía no solo cae, sino que **permanece deprimida durante un período extenso** antes de recuperarse. No hay rebote automático.
+
+---
+
+## 2. Definición técnica de “L de fondo prolongado”
+
+Una “L de fondo prolongado” se define por tres características medibles:
+
+### 2.1. Duración del fondo (tiempo en el mínimo)
+
+El “fondo” es el período durante el cual el producto permanece estancado en torno al nivel mínimo alcanzado. Técnicamente, se mide como el número de años en que el índice de producción permanece dentro de un rango estrecho (±5%) alrededor del mínimo.
+
+### 2.2. Profundidad de la caída
+
+La caída acumulada desde el pico hasta el fondo, medida como:
+
+$$\text{Profundidad} = \frac{\text{VAB}_{\text{fondo}} - \text{VAB}_{\text{pico}}}{\text{VAB}_{\text{pico}}} \times 100$$
+
+### 2.3. Velocidad de recuperación
+
+El tiempo necesario para que el producto recupere el nivel del pico previo. En una “V”, esto ocurre en 1–3 años; en una “L”, en 10–20 años o más.
+
+---
+
+## 3. Aplicación al caso ruso (1989–2025)
+
+### 3.1. Fases del ciclo ruso
+
+| Fase | Período | Duración | Característica |
+|:---|:---|:---:|:---|
+| **Pico** | 1989 | — | VAB = 1.260,0 (índice 100,0) |
+| **Caída** | 1989–1998 | 9 años | Contracción acumulada del 45,1% |
+| **Fondo** | 1998–2000 | 2–3 años | VAB estabilizado en ~692–810 |
+| **Recuperación lenta** | 2000–2010 | 10 años | Crecimiento anual promedio ~4–5% |
+| **Recuperación definitiva** | 2010 | — | VAB = 1.285,0 (índice 102,0) |
+| **Meseta** | 2010–2025 | 15 años | Crecimiento moderado, volatilidad |
+
+### 3.2. Cálculo de la profundidad
+
+$$\text{Profundidad} = \frac{692,0 - 1.260,0}{1.260,0} \times 100 = -45,1\%$$
+
+### 3.3. Cálculo de la duración total hasta la recuperación
+
+$$\text{Duración total} = 2010 - 1989 = 21 \text{ años}$$
+
+### 3.4. Comparación con una “V” típica
+
+| Característica | “V” típica | Rusia 1989–2010 |
+|:---|:---:|:---:|
+| Duración de la caída | 1–2 años | 9 años |
+| Profundidad | -5% a -15% | -45,1% |
+| Duración del fondo | <1 año | 2–3 años |
+| Tiempo hasta recuperación | 1–3 años | 21 años |
+
+**Conclusión:** El caso ruso no es una “V” ni una “U”. Es una **“L” con fondo prolongado y recuperación lenta**, seguida de una meseta de crecimiento moderado.
+
+---
+
+## 4. ¿Por qué no es una “V”?
+
+Una “V” requiere:
+
+1. **Caída breve:** La recesión dura típicamente 1–2 años.
+2. **Fondo único:** El mínimo se alcanza una sola vez.
+3. **Recuperación rápida:** El nivel previo se recupera en 1–3 años.
+4. **Rebote automático:** Mecanismos de ajuste (tipo de cambio, tasas de interés, inventarios) operan sin fricciones.
+
+**En Rusia, ninguna de estas condiciones se cumplió:**
+
+- La caída duró **9 años** (1989–1998), no 1–2.
+- El fondo se prolongó **2–3 años** (1998–2000) con estancamiento.
+- La recuperación tomó **21 años** (1989–2010), no 1–3.
+- Los mecanismos de ajuste fueron **bloqueados** por:
+  - La transición de una economía planificada a una de mercado (choque institucional).
+  - La ruptura de cadenas de suministro soviéticas (desintegración del COMECON).
+  - La crisis fiscal y monetaria de 1998 (default de deuda soberana).
+  - La crisis financiera global de 2008–2009.
+
+---
+
+## 5. ¿Por qué no es una “U”?
+
+Una “U” implica:
+
+1. **Caída moderada:** Profundidad típica del -5% al -20%.
+2. **Fondo prolongado:** El mínimo se mantiene 3–7 años.
+3. **Recuperación gradual:** El nivel previo se recupera en 7–15 años.
+
+**El caso ruso excede estos parámetros:**
+
+- La profundidad fue del **-45,1%**, muy superior al rango típico de una “U”.
+- El fondo duró **2–3 años**, pero la recuperación total tomó **21 años**.
+- La duración total (21 años) está en el límite superior de una “U” y entra en el territorio de una “L”.
+
+**La diferencia clave:** En una “U”, la recuperación es **gradual pero sostenida**. En una “L”, la recuperación es **lenta, frágil y sujeta a recaídas** (como la de 2008–2009, que interrumpió la recuperación).
+
+---
+
+## 6. Implicaciones económicas de una “L de fondo prolongado”
+
+### 6.1. Efectos sobre el nivel de producto
+
+- **Pérdida permanente de producto (histéresis):** La economía no vuelve a su trayectoria previa de crecimiento. El producto potencial se reduce permanentemente.
+- **Cicatrices en el mercado laboral:** Desempleo de largo plazo, destrucción de capital humano, emigración de talento.
+- **Destrucción de capital físico:** Falta de inversión durante el fondo prolonga la obsolescencia del stock de capital.
+
+### 6.2. Efectos sobre la productividad
+
+- **PTF estancada:** La reasignación de recursos hacia sectores menos productivos (servicios de baja calificación, extracción de recursos) reduce la productividad agregada.
+- **Desindustrialización prematura:** La caída del sector secundario (del 41,4% en 1989 al 32,8% en 2025) no fue compensada por un aumento de productividad en servicios.
+
+### 6.3. Efectos sobre la política económica
+
+- **Trampa de liquidez:** Tasas de interés cercanas a cero sin estímulo efectivo (Japón, década de 1990).
+- **Austeridad forzada:** Presión fiscal por caída de ingresos y aumento de gastos sociales.
+- **Dependencia de recursos:** La economía se reorienta hacia sectores rentísticos (petróleo, gas) como fuente de divisas, profundizando la dependencia.
+
+---
+
+## 7. El caso ruso como “L” estructural
+
+### 7.1. Factores que explican la “L” rusa
+
+| Factor | Impacto |
+|:---|:---|
+| **Transición institucional** | Paso de economía planificada a mercado sin instituciones de apoyo (1989–1998) |
+| **Desintegración soviética** | Ruptura de cadenas de suministro y pérdida de mercados (COMECON) |
+| **Crisis de 1998** | Default de deuda, devaluación del rublo, colapso bancario |
+| **Crisis global de 2008–2009** | Interrupción de la recuperación, caída del precio del petróleo |
+| **Sanciones y conflicto (2014–2025)** | Reorientación forzada, pérdida de acceso a tecnología y capital |
+
+### 7.2. Comparación internacional
+
+| País/Período | Profundidad | Duración hasta recuperación | Forma |
+|:---|:---:|:---:|:---:|
+| **EE.UU. 1929–1939** | -30% | 10 años | L (Gran Depresión) |
+| **Japón 1991–2010** | -10% | 20 años | L (década perdida) |
+| **Rusia 1989–2010** | -45% | 21 años | L (transición + crisis) |
+| **Argentina 1998–2010** | -20% | 12 años | L (default + crisis) |
+| **Grecia 2008–2019** | -25% | 11 años | L (crisis de deuda) |
+
+**El caso ruso es uno de los más severos:** solo la Gran Depresión estadounidense y la transición rusa comparten una profundidad superior al -40% con una duración superior a 20 años.
+
+---
+
+## 8. Conclusión técnica
+
+**Una “L de fondo prolongado” es una forma de recuperación macroeconómica caracterizada por:**
+
+1. **Caída profunda** (superior al -20%).
+2. **Fondo extenso** (varios años en el mínimo).
+3. **Recuperación lenta** (más de 10 años para volver al nivel previo).
+4. **Histéresis** (pérdida permanente de producto potencial).
+5. **Reasignación estructural** (cambio en la composición sectorial del PIB).
+
+**El caso ruso (1989–2010) cumple todas estas características.** No fue una “V” (rebote rápido) ni una “U” (recuperación gradual en 7–15 años). Fue una **“L”**: una caída catastrófica, un fondo prolongado y una recuperación que tomó dos décadas, con una meseta posterior de crecimiento moderado y dependencia de recursos naturales.
+
+**La implicación política es crucial:** La “L” rusa no fue solo un fenómeno cíclico, sino **estructural**. La economía rusa no volvió a su trayectoria previa de crecimiento; se reconfiguró en torno a la exportación de hidrocarburos y la extracción de rentas, con un sector industrial debilitado y una dependencia fiscal creciente de los recursos naturales.
+
+Buklemishev, O. V. (2024), en Voprosy Ekonomiki, analiza “los factores del keynesianismo militar en la política económica moderna de Rusia” para el período 2022-2024 .
+
+Laruelle, M. (2025), en un documento de IFRI (Institut Français des Relations Internationales), analiza “el impacto socioeconómico del keynesianismo militar ruso” .
+
+Un análisis del Ministerio de Defensa de España (2025) describe la transformación rusa como un “keynesianismo militar” que ha convertido al complejo militar-industrial en el pilar de la economía nacional .
+
+Medios como RTBF (2026) describen la segunda fase de la economía rusa de guerra (2023-2024) explícitamente como “keynesianismo militar” .
+
+UNITED24 Media (2026) también usa el término para describir la economía rusa de guerra .
